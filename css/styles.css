@@ -1,0 +1,144 @@
+ /* =========================================================
+           POMODORO CSS
+           PREFIJO: pm-
+        ========================================================= */
+
+        .pm-body {
+            background: #f4f6f9;
+        }
+
+        .pm-container {
+            max-width: 900px;
+            margin: auto;
+            padding-top: 40px;
+            padding-bottom: 40px;
+        }
+
+        .pm-timer-card {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+            border: none;
+        }
+
+        .pm-settings-card {
+            border-radius: 20px;
+            overflow: hidden;
+            border: none;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .05);
+        }
+
+        .pm-card-header {
+            padding: 20px;
+        }
+
+        .pm-work-mode {
+            background: #dc3545 !important;
+            color: white;
+        }
+
+        .pm-break-mode {
+            background: #28a745 !important;
+            color: white;
+        }
+
+        .pm-card-title {
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        .pm-mode-badge {
+            font-size: 14px;
+            padding: 8px 15px;
+            border-radius: 50px;
+        }
+
+        .pm-timer-display {
+            font-size: 90px;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .pm-progress {
+            height: 14px;
+            border-radius: 50px;
+            overflow: hidden;
+            background: #e9ecef;
+        }
+
+        .pm-progress-bar {
+            height: 100%;
+            transition: width .3s ease;
+        }
+
+        .pm-control-wrapper {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .pm-control-btn {
+            min-width: 140px;
+            margin: 5px;
+        }
+
+        .pm-cycle-badge {
+            padding: 10px 15px;
+            border-radius: 50px;
+            font-size: 14px;
+        }
+
+        .pm-settings-label {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .pm-settings-input {
+            border-radius: 10px;
+        }
+
+        .pm-save-btn {
+            border-radius: 12px;
+            padding: 12px;
+            font-weight: 600;
+        }
+
+        .pm-stats-box {
+            border-radius: 20px;
+            padding: 20px;
+            background: white;
+            margin-top: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .05);
+        }
+
+        .pm-section-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .pm-stat-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .pm-stat-value {
+            font-weight: 700;
+        }
+
+        @media(max-width:768px) {
+
+            .pm-timer-display {
+                font-size: 60px;
+            }
+
+            .pm-control-btn {
+                width: 100%;
+            }
+
+            .pm-container {
+                padding: 20px;
+            }
+
+        }
